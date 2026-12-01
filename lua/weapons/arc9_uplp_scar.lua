@@ -389,8 +389,8 @@ SWEP.Animations = {
         EventTable = {
             { s = pathUTC .. "cloth_3.ogg", t = 0, v = 0.8 },
             { s = pathUTC .. "raise.ogg", t = 2 / 30, v = 0.8 },
-            { s = pathUT .. "chpull.ogg", t = 6 / 30, v = 0.8 },
-            { s = pathUT .. "chrelease.ogg", t = 13.5 / 30, v = 0.8 },
+            { s = pathUT .. "chpull.ogg", t = 2 / 30 },
+            { s = pathUT .. "chrelease.ogg", t = 10 / 30 },
             { s = pathUTC .. "cloth_4.ogg", t = 40 / 60 },
         },
         IKTimeLine = {
