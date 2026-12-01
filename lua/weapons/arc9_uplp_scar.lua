@@ -366,6 +366,10 @@ local UTCrattle = {
     pathUTC .. "rattle3.ogg",
 }
 
+local b2i = {
+    pathUTC .. "shoulder_med.ogg",
+}
+
 local thetoggle = {{
     s = {
         "arc9/toggles/flashlight_laser_toggle_off_01.ogg",
@@ -521,6 +525,8 @@ SWEP.Animations = {
             { s = pathUTC .. "magpouch.ogg", t = 10 / 30, v = 0.4 },
             { s = pathUT .. "struggle.ogg", t = 25 / 30, v = 0.8 },
             { s = pathUT .. "magin.ogg", t = 30 / 30, v = 0.8 },
+            { s = UTCrattle, t = 32, v = 0.8 },
+            { s = b2i, t = 35 / 30, v = 0.8 },
 
             {hide = 0, t = 0},
             {hide = 1, t = 0.42},
@@ -546,7 +552,9 @@ SWEP.Animations = {
             { s = pathUTC .. "magpouch.ogg", t = 10 / 30, v = 0.4 },
             { s = pathUT .. "struggle.ogg", t = 25 / 30, v = 0.8 },
             { s = pathUT .. "magin.ogg", t = 30 / 30, v = 0.8 },
-            { s = pathUT .. "boltcatch.ogg", t = 41 / 30, v = 0.8 },
+            { s = pathUT .. "boltcatchpress.ogg", t = 41 / 30, v = 0.8 },
+            { s = UTCrattle, t = 44, v = 0.8 },
+            { s = b2i, t = 52 / 30, v = 0.8 },
 
             {hide = 0, t = 0},
             {hide = 1, t = 0.42},
@@ -598,7 +606,7 @@ SWEP.Animations = {
             { s = pathUTC .. "magpouch.ogg", t = 10 / 30, v = 0.4 },
             { s = pathUT .. "struggle.ogg", t = 22.5 / 30, v = 0.8 },
             { s = pathUT .. "magin.ogg", t = 27.5 / 30, v = 0.8 },
-            { s = pathUT .. "boltcatch.ogg", t = 36 / 30 + 0.05, v = 0.8 },
+            { s = pathUT .. "boltcatchpress.ogg", t = 36 / 30 + 0.05, v = 0.8 },
 
             {hide = 0, t = 0},
             {hide = 1, t = 0.42},
@@ -652,7 +660,7 @@ SWEP.Animations = {
             { s = pathUTC .. "magpouch.ogg", t = 8 / 30, v = 0.4 },
             { s = pathUT .. "struggle.ogg", t = 22.5 / 30, v = 0.8 },
             { s = pathUT .. "magin.ogg", t = 27.5 / 30, v = 0.8 },
-            { s = pathUT .. "boltcatch.ogg", t = 36 / 30, v = 0.8 },
+            { s = pathUT .. "boltcatchpress.ogg", t = 36 / 30, v = 0.8 },
 
             {hide = 0, t = 0},
             {hide = 1, t = 0.42},
@@ -706,7 +714,7 @@ SWEP.Animations = {
             { s = pathUTC .. "magpouch.ogg", t = 8 / 30, v = 0.4 },
             { s = pathUT .. "struggle.ogg", t = 27.5 / 30, v = 0.8 },
             { s = pathUT .. "magin.ogg", t = 32.5 / 30, v = 0.8 },
-            { s = pathUT .. "boltcatch.ogg", t = 46 / 30, v = 0.8 },
+            { s = pathUT .. "boltcatchpress.ogg", t = 46 / 30, v = 0.8 },
 
             {hide = 0, t = 0},
             {hide = 1, t = 0.5},
@@ -761,7 +769,7 @@ SWEP.Animations = {
             { s = pathUTC .. "magpouch.ogg", t = 8 / 30, v = 0.4 },
             { s = pathUT .. "struggle.ogg", t = 27.5 / 30, v = 0.8 },
             { s = pathUT .. "magin.ogg", t = 32.5 / 30, v = 0.8 },
-            { s = pathUT .. "boltcatch.ogg", t = 46 / 30, v = 0.8 },
+            { s = pathUT .. "boltcatchpress.ogg", t = 46 / 30, v = 0.8 },
 
             {hide = 0, t = 0},
             {hide = 1, t = 0.42},
