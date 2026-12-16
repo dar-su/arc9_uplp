@@ -6,3 +6,4 @@ lua/weapons/.idea/*
 *.idea/*
 /lua/weapons/.idea
 *.xml
+*.reapeaks
