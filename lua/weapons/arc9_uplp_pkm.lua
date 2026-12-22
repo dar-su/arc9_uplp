@@ -317,9 +317,9 @@ SWEP.DistantShootSound = {
 }
 
 SWEP.DistantShootSoundIndoor = {
-    pathUTC .. "762x39tails/fire-dist-762x39-rif-int-01.wav",
-    pathUTC .. "762x39tails/fire-dist-762x39-rif-int-02.wav",
-    pathUTC .. "762x39tails/fire-dist-762x39-rif-int-03.wav",
+    pathUTC .. "308tails/fire-dist-308-rif-int-01.wav",
+    pathUTC .. "308tails/fire-dist-308-rif-int-02.wav",
+    pathUTC .. "308tails/fire-dist-308-rif-int-03.wav",
 }
 
 SWEP.LayerSoundIndoor = SWEP.DistantShootSoundIndoor
