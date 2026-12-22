@@ -512,7 +512,7 @@ SWEP.Animations = {
         Mult = 1.05,
         EventTable = {
             { s = pathUTC .. "pistol_rattle_2.ogg", t = 0 },
-            { s = pathUT .. "sliderel_deact.ogg", t = 1 / 60 v = 0.1 },
+            { s = pathUT .. "sliderel_deact.ogg", t = 1 / 60, v = 0.1 },
             { s = pathUT .. "magout.ogg", t = 0 },
             { s = pathUTC .. "magpouch_pull_small.ogg", t = 4 / 60, v = 0.3 },
             { s = pathUT .. "magin.ogg", t = 22 / 60 },
